@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1 class="app-title">Weather App</h1>
+
+    <form id="searchForm" class="search-form">
+      <input
+        type="text"
+        id="cityInput"
+        class="search-input"
+        placeholder="Enter city name (e.g. London)"
+        autocomplete="off"
+        required
+      />
+      <button type="submit" class="search-btn">Search</button>
+    </form>
+
+    <div id="statusMessage" class="status-message"></div>
+
+    <div id="weatherCard" class="weather-card hidden">
+      <div class="location-row">
+        <h2 id="cityName">--</h2>
+        <span id="cityCountry" class="country-badge">--</span>
+      </div>
+      <p id="dateTime" class="date-time">--</p>
+
+      <div class="main-info">
+        <img id="weatherIcon" src="" alt="" class="weather-icon" />
+        <div class="temp-block">
+          <span id="temperature" class="temperature">--°</span>
+          <span id="weatherDesc" class="weather-desc">--</span>
+        </div>
+      </div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <span class="detail-label">Feels Like</span>
+          <span id="feelsLike" class="detail-value">--°</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Humidity</span>
+          <span id="humidity" class="detail-value">--%</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Wind Speed</span>
+          <span id="windSpeed" class="detail-value">-- km/h</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Pressure</span>
+          <span id="pressure" class="detail-value">-- hPa</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
